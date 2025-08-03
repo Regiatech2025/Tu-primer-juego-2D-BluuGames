@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.mono/
+export_presets.cfg
+# Ignorar archivos binarios generados en el build
+*.exe
+*.zip
+*.pck
+*.apk
